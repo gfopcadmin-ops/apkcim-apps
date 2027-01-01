@@ -1,0 +1,9 @@
+{
+  "name": "apkcim-jpg2png",
+  "applicationId": "com.apkcim.jpg2png",
+  "versionCode": 1,
+  "versionName": "1.0.0",
+  "minSdk": 24,
+  "targetSdk": 35,
+  "keystore": "apkcim"
+}

@@ -1,0 +1,9 @@
+{
+  "name": "apkcim-pdfmerge",
+  "applicationId": "com.apkcim.pdfmerge",
+  "versionCode": 1,
+  "versionName": "1.0.0",
+  "minSdk": 24,
+  "targetSdk": 35,
+  "keystore": "apkcim"
+}
